@@ -1,5 +1,5 @@
 :root {
-  --main-color: #b91c1c;   /* 首里城の赤 */
+  --main-color: #E0F7FA;   /* 首里城の赤 */
   --bg-color: #fff8f0;
   --text-color: #222222;
 }
@@ -19,7 +19,7 @@ body {
 .site-header,
 .site-footer {
   background-color: var(--main-color);
-  color: #ffffff;
+  color: #222222;
   text-align: center;
   padding: 24px 16px;
 }
@@ -34,7 +34,10 @@ body {
 /* ★⑦ 穴埋め：ヘッダーに背景画像（images/cover.webp）を設定してみよう
    ここは自分で書く！ ヒントは教科書 p.277（7-2「CSSで装飾しよう」） */
 .site-header {
-
+ background-image: url("images/image2.png");
+ background-repeat: no-repeat;
+ background-position: center;
+ background-size: cover;
 }
 
 .container {
